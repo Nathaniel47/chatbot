@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+chatvenv/
+
+# Environment variables
+.env
+
+# Chroma / vector DB (usually large)
+chroma_db/
+
+# OS files
+.DS_Store
